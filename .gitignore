@@ -1,0 +1,34 @@
+# --- Python Basics ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+# Common names for virtual envs
+venv/
+.venv/
+env/
+ENV/
+
+# --- Environment Variables & Secrets ---
+# NEVER commit these. They often contain API keys/passwords.
+.env
+.env.local
+
+# --- Distribution / Build ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Operating System Files ---
+# Mac
+.DS_Store
+# Windows
+Thumbs.db
+
+# --- Editor / IDE Settings ---
+# VS Code
+.vscode/
+# PyCharm / IntelliJ
+.idea/
